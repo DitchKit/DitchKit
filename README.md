@@ -1,16 +1,24 @@
-## Hi there 👋
+# DitchKit
 
-<!--
-**DitchKit/DitchKit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Spend less. Keep what works.**
 
-Here are some ideas to get you started:
+DitchKit helps households and small businesses reduce recurring costs with practical calculators, free software migration guidance, and affordable digital tools. Try the value before spending anything.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Start here — free resources
+
+| What you want to do | Try it free |
+| --- | --- |
+| Decide whether to repair or replace something | [Fix Before Buying](https://ditchkit-migration-check.mdhmpr39.chatgpt.site/fix-before-buying) — compare the whole cost, not just the first quote. |
+| Find alternatives to recurring software bills | [Free Software Switchboard](https://ditchkit-migration-check.mdhmpr39.chatgpt.site/free-software-switchboard) — explore alternatives and plan a careful switch. |
+| See how much subscriptions cost you | [Subscription savings calculator](https://ditchkit-migration-check.mdhmpr39.chatgpt.site/subscription-check) — compare monthly and annual costs. |
+| Introduce AI to a small business without another unnecessary subscription | [Small Business AI Integration](https://ditchkit-migration-check.mdhmpr39.chatgpt.site/small-business-ai-integration) — preview the field guide and workbook. |
+
+## Save before you switch
+
+Before canceling a paid app, export your data, preserve the original backup, test a replacement with sample data, and check that your important records survived. Only cancel when you are comfortable with the results.
+
+[Explore practical one-time tools](https://payhip.com/TheMadHadder/collection/ditchkit-one-time-tools) · [Read our Field Notes](https://ditchkit-migration-check.mdhmpr39.chatgpt.site/field-notes)
+
+**Pay what it is worth:** The full Fix Before Buying browser planner is free. Its optional [offline copy](https://payhip.com/b/4MpxT) welcomes $0; $2.99 is suggested. Other DitchKit tools have transparent one-time prices. No DitchKit subscription.
+
+DitchKit resources are AI-assisted and tested; estimates are illustrative, not guaranteed savings. This repository is the public resource index, not the source code or a license for the commercial tools.
